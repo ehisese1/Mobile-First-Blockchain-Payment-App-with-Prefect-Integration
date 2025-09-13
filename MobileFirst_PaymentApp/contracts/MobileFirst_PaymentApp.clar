@@ -173,7 +173,6 @@
     ERR-USER-NOT-REGISTERED
   )
 )
-
 ;; Create Payment
 (define-public (create-payment 
   (recipient principal) 
