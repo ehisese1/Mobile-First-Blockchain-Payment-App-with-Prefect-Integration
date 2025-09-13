@@ -147,7 +147,6 @@
     ERR-USER-NOT-REGISTERED
   )
 )
-
 ;; Check and Update Daily Spending Limit
 (define-private (check-daily-limit (user principal) (amount uint))
   (match (map-get? users user)
