@@ -338,7 +338,6 @@
     (err u404)
   )
 )
-
 ;; Utility Bill Payment Integration
 (define-public (pay-utility-bill 
   (utility-provider principal)
