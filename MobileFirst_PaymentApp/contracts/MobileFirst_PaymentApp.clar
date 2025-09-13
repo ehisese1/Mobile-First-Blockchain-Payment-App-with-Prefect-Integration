@@ -72,7 +72,6 @@
     next-action: (string-ascii 100)
   }
 )
-
 ;; Utility Functions
 (define-private (get-current-timestamp)
   ;; Generate unique timestamps using contract state
