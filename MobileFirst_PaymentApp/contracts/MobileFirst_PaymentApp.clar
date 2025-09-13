@@ -212,7 +212,6 @@
     (ok payment-id)
   )
 )
-
 ;; Process Payment (Execute the actual STX transfer)
 (define-public (process-payment (payment-id uint))
   (match (map-get? payments payment-id)
