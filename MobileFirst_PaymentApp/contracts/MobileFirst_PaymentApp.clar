@@ -265,7 +265,6 @@
     ERR-INVALID-RECIPIENT
   )
 )
-
 ;; Merchant Registration
 (define-public (register-merchant 
   (business-name (string-ascii 50))
