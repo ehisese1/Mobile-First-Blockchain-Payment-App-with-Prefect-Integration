@@ -121,7 +121,6 @@
     )
   )
 )
-
 ;; PIN Verification
 (define-private (verify-pin (user principal) (pin-hash (buff 32)))
   (match (map-get? users user)
