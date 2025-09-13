@@ -108,7 +108,6 @@
     (ok true)
   )
 )
-
 ;; Verify User (Admin function for KYC completion)
 (define-public (verify-user (user principal))
   (begin
