@@ -252,7 +252,6 @@
     ERR-PAYMENT-NOT-FOUND
   )
 )
-
 ;; Mobile-to-Mobile Payment (using mobile numbers)
 (define-public (send-to-mobile 
   (recipient-mobile (string-ascii 15))
